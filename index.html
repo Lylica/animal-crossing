@@ -7,85 +7,117 @@
     <title>Animal Crossing Wiki</title>
 
     <style>
+        /*Reseta os componentes para zero*/
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /*Villagers*/
         #villagers{
             height: auto;
-            width: 20%;
+            width: 220px;
             background-color: #F7F4E5;
-            border-radius: 65px;
+            border-radius: 50px;
+            padding: 10px;
+            margin: 20px;
         }
 
         .villager-img{
             width: 120px; 
             height: 200px;
-            margin-left: 30%;  
+            margin-left: 20%;  
+            margin-bottom: 10px;
+            margin-top: 10px;
         }
 
+        .leaf-img{
+            width: 30px;
+            height: 30px;
+            margin-left: 75%;
+            margin-top: 10px;
+        }
+
+        .logo{
+            width: 100px;
+            height: 100px;
+            margin-left: 75%;
+            margin-top: 10px;
+        }
+        
+
+        /*Componentes*/
         body{
             background-color: #A48D64;
         }
 
+        .titulo{
+            text-align: center;
+            padding: 20px;
+            color: #5b4d37;
+            font-weight: bold;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .cabecalho{
+            background-color: #F7F4E5;
+            width: auto;
+            height: 80px;
+        }
+
+        /*Textos e imagens*/
         .text{
             text-align: center;
         }
 
-        .name{
-            background-color: #FFACBE;
-            margin-left: 25%;
-            width: 50%;
+        .topic{
+            margin-left: 13%;
+            width: 150px;
             height: 20px;
             border-radius: 2px;
+            margin-bottom: 5px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
         }
-
-        .personality{
-            background-color: #CB99F8;
-            margin-left: 25%;
-            width: 50%;
-            height: 20px;
-            border-radius: 2px;
-        }
-
-        .birthday{
-            background-color: #89DBC4;
-            margin-left: 25%;
-            width: 50%;
-            height: 20px;
-            border-radius: 2px;
-        }
-
 
     </style>
 
 </head>
 
 <body>
-    <header>
-        <h1>Animal Crossing Wiki</h1>
-        <p>Villagers</p>
+    <header class="cabecalho">
+        <h1 class="titulo">Animal Crossing Wiki</h1>
+        <picture>
+            <source type="image/webp" srcset="animalcrossing-logo.webp">
+            <img class="logo" src="animalcrossing-logo.jpg" alt="villager">
+        </picture>
     </header>
 
     <main>
         <section id="villagers">
             <div class="villager-card">
+                <picture>
+                    <source type="image/webp" srcset="leaf.webp">
+                    <img class="leaf-img" src="leaf.jpg" alt="villager">
+                </picture>
 
-                <h2 class="text">Villager</h2>
-                
                 <picture>
                     <source type="image/webp" srcset="isabelle.webp">
                     <img class="villager-img" src="isabelle.jpg" alt="villager">
                 </picture>
 
-                <div class="name">
+                <div class="topic">
                     <p class="text"><strong>Name:</strong> Isabelle</p>
                 </div>
 
-                <div class="personality">
-                    <p class="text"><strong>Personality:</strong> aaaaa</p>
+                <div class="topic">
+                    <p class="text"><strong>Birthday:</strong> 20/10</p>
+                </div>
+                
+                <div class="topic">
+                    <p class="text"><strong>Species:</strong> Dog</p>
                 </div>
 
-                <div class="birthday">
-                    <p class="text"><strong>Birthday:</strong> 00/00</p>
-                </div>
-    
             </div>
         </section>
     </main>
