@@ -14,10 +14,14 @@
             box-sizing: border-box;
         }
 
-        /*Villagers*/
+        /*Card Villagers*/
         #villagers{
+            display: flex;
+        }
+
+        .villager-card{
             height: auto;
-            width: 220px;
+            width: 230px;
             background-color: #F7F4E5;
             border-radius: 50px;
             padding: 10px;
@@ -41,9 +45,22 @@
 
         .logo{
             width: 100px;
-            height: 100px;
-            margin-left: 75%;
-            margin-top: 10px;
+            height: 70px;
+            margin-left: 1%;
+            margin-top: 1%;
+        }
+
+        .text{
+            text-align: center;
+        }
+
+        .topic{
+            margin-left: 13%;
+            width: 150px;
+            height: 20px;
+            border-radius: 2px;
+            margin-bottom: 5px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
         }
         
 
@@ -64,20 +81,8 @@
             background-color: #F7F4E5;
             width: auto;
             height: 80px;
-        }
-
-        /*Textos e imagens*/
-        .text{
-            text-align: center;
-        }
-
-        .topic{
-            margin-left: 13%;
-            width: 150px;
-            height: 20px;
-            border-radius: 2px;
-            margin-bottom: 5px;
-            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
         }
 
     </style>
@@ -86,15 +91,17 @@
 
 <body>
     <header class="cabecalho">
-        <h1 class="titulo">Animal Crossing Wiki</h1>
         <picture>
-            <source type="image/webp" srcset="animalcrossing-logo.webp">
-            <img class="logo" src="animalcrossing-logo.jpg" alt="villager">
+                <source type="image/webp" srcset="animalcrossing-logo.webp">
+                <img class="logo" src="animalcrossing-logo.jpg" alt="villager">
         </picture>
+        <h1 class="titulo">Animal Crossing Wiki</h1>
     </header>
 
     <main>
         <section id="villagers">
+
+            <!--Isabelle-->
             <div class="villager-card">
                 <picture>
                     <source type="image/webp" srcset="leaf.webp">
@@ -117,8 +124,33 @@
                 <div class="topic">
                     <p class="text"><strong>Species:</strong> Dog</p>
                 </div>
-
             </div>
+
+            <!--Tom Nook-->
+            <div class="villager-card">
+                <picture>
+                    <source type="image/webp" srcset="leaf.webp">
+                    <img class="leaf-img" src="leaf.jpg" alt="villager">
+                </picture>
+
+                <picture>
+                    <source type="image/webp" srcset="tom-nook.webp">
+                    <img class="villager-img" src="tom-nook.jpg" alt="villager">
+                </picture>
+
+                <div class="topic">
+                    <p class="text"><strong>Name:</strong> Tom Nook</p>
+                </div>
+
+                <div class="topic">
+                    <p class="text"><strong>Birthday:</strong> 30/05</p>
+                </div>
+                
+                <div class="topic">
+                    <p class="text"><strong>Species:</strong> Racoon</p>
+                </div>
+            </div>
+
         </section>
     </main>
 </body>
